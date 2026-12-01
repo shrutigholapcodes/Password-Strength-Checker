@@ -23,6 +23,11 @@ A Python-based password strength checker that evaluates password requirements, d
 
 ➤Conditional statements
 
+# DISClAIMER
+
+This is an educational project. Its scoring system is a basic demonstration and is not a comprehensive password security assessment.
+
+
 ➤Loops and indexing
 
 ➤Lists and dictionaries
