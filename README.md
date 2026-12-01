@@ -1,4 +1,4 @@
-# PASSWORD STRENGTH CHECKER
+# PASSWORD STRENGTH CHECKER 🔐
 A Python-based password strength checker that evaluates password requirements, detects repeated characters, and provides suggestions to improve password quality.
 
 # FEATURES
